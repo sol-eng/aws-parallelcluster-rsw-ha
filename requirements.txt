@@ -421,19 +421,19 @@ aws-parallelcluster==3.16.3
     # via aws-parallelcluster-rsw-ha
 blinker==1.9.0
     # via flask
-boto3==1.43.118
+boto3==1.44.19
     # via aws-parallelcluster
-botocore==1.43.118
+botocore==1.44.19
     # via
     #   boto3
     #   s3transfer
 cattrs==23.1.2
     # via jsii
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-click==8.5.0
+click==8.5.1
     # via
     #   clickclick
     #   flask
@@ -499,7 +499,7 @@ frozenlist==1.8.0
     # via
     #   aiohttp
     #   aiosignal
-idna==3.20
+idna==3.21
     # via
     #   requests
     #   yarl
@@ -588,7 +588,7 @@ markupsafe==3.0.4
     #   werkzeug
 marshmallow==3.26.2
     # via aws-parallelcluster
-multidict==7.1.0
+multidict==7.2.1
     # via
     #   aiohttp
     #   yarl
@@ -661,9 +661,9 @@ python-dateutil==2.9.0.post0
     # via
     #   botocore
     #   jsii
-python-multipart==0.0.32
+python-multipart==0.0.34
     # via connexion
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   aws-parallelcluster
     #   clickclick
