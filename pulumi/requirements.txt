@@ -60,7 +60,7 @@ protobuf==6.33.6
     #   googleapis-common-protos
     #   opentelemetry-proto
     #   pulumi
-pulumi==3.279.0
+pulumi==3.283.0
     # via
     #   parallelcluster-pulumi
     #   pulumi-aws
@@ -71,9 +71,9 @@ pulumi-aws==6.83.4
     # via parallelcluster-pulumi
 pulumi-command==1.3.0
     # via parallelcluster-pulumi
-pulumi-random==4.21.6
+pulumi-random==4.21.7
     # via parallelcluster-pulumi
-pulumi-tls==5.6.3
+pulumi-tls==5.6.4
     # via parallelcluster-pulumi
 pyyaml==6.0.3
     # via pulumi
