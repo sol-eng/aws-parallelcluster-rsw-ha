@@ -1277,7 +1277,7 @@ wheels = [
 
 [[package]]
 name = "aws-parallelcluster"
-version = "3.16.3"
+version = "3.16.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aws-cdk-aws-batch" },
@@ -1307,12 +1307,13 @@ dependencies = [
     { name = "packaging" },
     { name = "pyyaml" },
     { name = "setuptools" },
+    { name = "six" },
     { name = "tabulate" },
     { name = "werkzeug" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2e/95/7b164a89d27fd6c9480eab4959b519d0be029c4cf6a0a1efc71d70116a60/aws_parallelcluster-3.16.3.tar.gz", hash = "sha256:a4b9197b8a20992d5769d268cc1ecf91be9eccb37b7dd16c6ce97319167f142c", size = 369155, upload-time = "2026-11-17T20:26:06.949Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/da/898c64f7b7a7d0c538e89da390016c225fa12c71fa1b4ba1e7ad1e9064a5/aws_parallelcluster-3.16.4.tar.gz", hash = "sha256:d3bd7d15860546d70deac029cb2b86732eb1e2c9ca0181f7482cf42880eff949", size = 373567, upload-time = "2026-12-21T17:16:47.675Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/23/e94b7e7fb4b9c36c99f75a256cafb7886066b61ec20401e3639aef563229/aws_parallelcluster-3.16.3-py3-none-any.whl", hash = "sha256:68741382c8d2e35a71e0de6d4e3cc66ab5e90439d76e14e792de053d04fdec3a", size = 525503, upload-time = "2026-11-17T20:26:05.767Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/28/b36df1a7dded816488f189ad84783a28be14d5a7ef85495de0f346bbd81a/aws_parallelcluster-3.16.4-py3-none-any.whl", hash = "sha256:27450dc98b2ea903a4f4eb7aef7a9f43fdf4755fb341d792abc8f4cf669ac26e", size = 529911, upload-time = "2026-12-21T17:16:46.683Z" },
 ]
 
 [[package]]
@@ -1324,7 +1325,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "aws-parallelcluster", specifier = "==3.16.3" }]
+requires-dist = [{ name = "aws-parallelcluster", specifier = "==3.16.4" }]
 
 [[package]]
 name = "blinker"
